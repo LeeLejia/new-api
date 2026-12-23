@@ -54,6 +54,8 @@
 
 </div>
 
+> Personal fork of [QuantumNous/new-api](https://github.com/QuantumNous/new-api). This branch migrates the interface and creation workspace from [chenxq-297/new-api, custom/rc47](https://github.com/chenxq-297/new-api/tree/custom/rc47), based on rc.47, onto the current upstream main. The original character images are excluded from the published repository; see [asset notes](web/public/branding/lulu/ASSETS.txt). Upstream synchronization is governed by [AGENTS.md](AGENTS.md#fork-maintenance-and-upstream-synchronization).
+
 ---
 
 ## 📝 Project Description

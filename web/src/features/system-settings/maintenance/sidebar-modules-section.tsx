@@ -17,7 +17,7 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 For commercial licensing, please contact support@quantumnous.com
 */
 import { useEffect, useMemo } from 'react'
-import { useForm } from 'react-hook-form'
+import { useForm, useWatch } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
 
 import {
@@ -101,6 +101,14 @@ export function SidebarModulesSection({
       detail: {
         title: t('Dashboard'),
         description: t('Aggregated usage metrics and trend charts.'),
+      },
+      image_generation: {
+        title: t('Image Generation'),
+        description: t('Create images from a text prompt.'),
+      },
+      video_generation: {
+        title: t('Video Generation'),
+        description: t('Create videos and follow their progress.'),
       },
       token: {
         title: t('Token management'),
@@ -190,6 +198,7 @@ export function SidebarModulesSection({
     form.reset(SIDEBAR_MODULES_DEFAULT)
   }
 
+  const values = useWatch({ control: form.control })
   const sections = Object.entries(config)
 
   return (
@@ -260,10 +269,7 @@ export function SidebarModulesSection({
                               <Switch
                                 checked={Boolean(field.value)}
                                 onCheckedChange={field.onChange}
-                                disabled={
-                                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                                  !form.watch(`${sectionKey}.enabled` as any)
-                                }
+                                disabled={!values[sectionKey]?.enabled}
                               />
                             </FormControl>
                           </SettingsSwitchItem>

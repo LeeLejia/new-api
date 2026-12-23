@@ -61,23 +61,6 @@ export function SidebarModulesCard() {
 
   const sectionDefs: SectionDef[] = [
     {
-      key: 'chat',
-      title: t('Chat Area'),
-      description: t('Playground and chat functions'),
-      modules: [
-        {
-          key: 'playground',
-          title: t('Playground'),
-          description: t('AI model testing environment'),
-        },
-        {
-          key: 'chat',
-          title: t('Chat'),
-          description: t('Chat session management'),
-        },
-      ],
-    },
-    {
       key: 'console',
       title: t('Console Area'),
       description: t('Data management and log viewing'),
@@ -86,6 +69,16 @@ export function SidebarModulesCard() {
           key: 'detail',
           title: t('Dashboard'),
           description: t('System data statistics'),
+        },
+        {
+          key: 'image_generation',
+          title: t('Image Generation'),
+          description: t('Create images from a text prompt.'),
+        },
+        {
+          key: 'video_generation',
+          title: t('Video Generation'),
+          description: t('Create videos and follow their progress.'),
         },
         {
           key: 'token',

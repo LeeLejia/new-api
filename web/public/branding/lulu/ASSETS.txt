@@ -1,0 +1,9 @@
+Theme migration from chenxq-297/new-api, custom/rc47.
+
+The original lounge.png and pool.png are local visual review assets only.
+Their source (LiblibAI, creator AIPM狂想智绘) expressly disallows commercial use.
+They must not be committed, published, or included in distributed builds.
+Source: https://www.liblib.art/modelinfo/b0dbf3529f92486ca65cb0b803ad3279
+
+Local visual review may provide these ignored files. Published builds must use
+separately authorized or original artwork. The interface hides missing art.

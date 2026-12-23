@@ -22,20 +22,18 @@ import {
   ClipboardList,
   CreditCard,
   FileText,
-  FlaskConical,
+  ImagePlus,
   Key,
   LayoutDashboard,
   ListTodo,
-  MessageSquare,
   PlugZap,
   Radio,
   ServerCog,
   Settings,
-  ShieldCheck,
   Ticket,
   User,
   Users,
-  Wallet,
+  Video,
   Workflow,
 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
@@ -55,22 +53,6 @@ export function useSidebarData(badges: SidebarBadges = {}): SidebarData {
   return {
     navGroups: [
       {
-        id: 'chat',
-        title: t('Chat'),
-        items: [
-          {
-            title: t('Playground'),
-            url: '/playground',
-            icon: FlaskConical,
-          },
-          {
-            title: t('Chat'),
-            icon: MessageSquare,
-            type: 'chat-presets',
-          },
-        ],
-      },
-      {
         id: 'general',
         title: t('General'),
         items: [
@@ -83,6 +65,16 @@ export function useSidebarData(badges: SidebarBadges = {}): SidebarData {
             title: t('Dashboard'),
             url: '/dashboard/models',
             icon: LayoutDashboard,
+          },
+          {
+            title: t('Image Generation'),
+            url: '/generate/images',
+            icon: ImagePlus,
+          },
+          {
+            title: t('Video Generation'),
+            url: '/generate/videos',
+            icon: Video,
           },
           {
             title: t('API Keys'),
@@ -113,19 +105,10 @@ export function useSidebarData(badges: SidebarBadges = {}): SidebarData {
         title: t('Personal'),
         items: [
           {
-            title: t('Wallet'),
-            url: '/wallet',
-            icon: Wallet,
-          },
-          {
-            title: t('Profile'),
+            title: t('Personal Center'),
             url: '/profile',
+            configUrls: ['/wallet', '/profile', '/security'],
             icon: User,
-          },
-          {
-            title: t('Security & Access'),
-            url: '/security',
-            icon: ShieldCheck,
           },
         ],
       },
