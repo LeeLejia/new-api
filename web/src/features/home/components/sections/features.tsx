@@ -16,7 +16,7 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 For commercial licensing, please contact support@quantumnous.com
 */
-import { ChartNoAxesColumn, Coins, Sparkles } from 'lucide-react'
+import { Coins, Sparkles } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 export function Features() {
@@ -38,17 +38,11 @@ export function Features() {
       icon: Sparkles,
       tone: 'bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300',
     },
-    {
-      title: t('Usage-based pricing'),
-      description: t('Pay for what you use and track spending as you go.'),
-      icon: ChartNoAxesColumn,
-      tone: 'bg-sky-100 text-sky-800 dark:bg-sky-900/30 dark:text-sky-300',
-    },
   ]
 
   return (
     <section className='px-4 pb-12 sm:px-8 sm:pb-20' aria-label={t('Features')}>
-      <div className='mx-auto grid max-w-6xl gap-4 md:grid-cols-3'>
+      <div className='mx-auto grid max-w-6xl gap-4 md:grid-cols-2'>
         {features.map((feature) => (
           <article
             key={feature.title}
