@@ -54,6 +54,8 @@
 
 </div>
 
+> 本项目是 [QuantumNous/new-api](https://github.com/QuantumNous/new-api) 的个人 Fork。当前分支将基于 rc.47 的[噜家主题界面和创作工作台](https://github.com/chenxq-297/new-api/tree/custom/rc47)迁移至官方当前 main。原角色插图不纳入公开仓库，见[素材说明](web/public/branding/lulu/ASSETS.txt)。上游同步纪律见 [AGENTS.md](AGENTS.md#fork-maintenance-and-upstream-synchronization)。
+
 ---
 
 ## 📝 项目说明
