@@ -121,10 +121,9 @@ export function Home() {
   }
 
   return (
-    <PublicLayout showMainContainer={false}>
+    <PublicLayout showMainContainer={false} footer={<Footer />}>
       <Hero isAuthenticated={isAuthenticated} />
       <Features />
-      <Footer />
     </PublicLayout>
   )
 }

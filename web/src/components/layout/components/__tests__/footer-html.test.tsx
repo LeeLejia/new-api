@@ -17,7 +17,7 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 For commercial licensing, please contact support@quantumnous.com
 */
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { cleanup, render } from '@testing-library/react'
+import { cleanup, render, screen, within } from '@testing-library/react'
 import { afterEach, describe, expect, test } from 'vitest'
 
 import { STATUS_QUERY_KEY } from '@/lib/status-query'
@@ -42,6 +42,15 @@ afterEach(() => {
 })
 
 describe('custom footer HTML', () => {
+  test('custom footer directs readers to the site license page', () => {
+    renderFooterWithHtml('<p>Lemon ii</p>')
+
+    const footer = screen.getByRole('contentinfo')
+    const links = within(footer).getAllByRole('link')
+    expect(links).toHaveLength(1)
+    expect(links[0]).toHaveAttribute('href', '/about#open-source')
+  })
+
   test('footer HTML with an inline event handler renders without the handler', () => {
     renderFooterWithHtml(
       '<a href="https://example.com">Support</a><img src="x" onerror="alert(1)">'
