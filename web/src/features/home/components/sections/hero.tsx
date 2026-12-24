@@ -58,7 +58,7 @@ export function Hero(props: HeroProps) {
             {t('Welcome to Lulu API')}
           </span>
           <h1 className='mt-5 text-3xl leading-snug font-semibold tracking-tight sm:text-4xl lg:text-5xl'>
-            {t('Give your ideas room to grow.')}
+            {t('Great models. Spend less.')}
           </h1>
           <p className='mt-5 max-w-sm text-sm leading-relaxed text-[#516c65] dark:text-[#c4d2c7]'>
             {t(
