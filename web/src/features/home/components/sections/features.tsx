@@ -23,23 +23,25 @@ export function Features() {
   const { t } = useTranslation()
   const features = [
     {
-      title: t('One place to connect'),
-      description: t('Connect your favorite AI models through a unified API.'),
+      title: t('Switch models through one API'),
+      description: t(
+        'Use the same API endpoint for supported models from different providers.'
+      ),
       icon: Network,
       tone: 'bg-primary/10 text-primary',
     },
     {
-      title: t('Understand every expense'),
+      title: t('See what each request costs'),
       description: t(
-        'Track usage and costs for each request in your dashboard.'
+        'Check token usage and charges for each call in your usage logs.'
       ),
       icon: Coins,
       tone: 'bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300',
     },
     {
-      title: t('Start at your own pace'),
+      title: t('Give each project its own key'),
       description: t(
-        'Create an API key, choose a model, and start your next project.'
+        'Choose which models each key can use and set its quota and expiry.'
       ),
       icon: KeyRound,
       tone: 'bg-sky-100 text-sky-800 dark:bg-sky-900/30 dark:text-sky-300',
