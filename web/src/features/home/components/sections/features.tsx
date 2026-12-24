@@ -16,34 +16,32 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 For commercial licensing, please contact support@quantumnous.com
 */
-import { Coins, KeyRound, Network } from 'lucide-react'
+import { ChartNoAxesColumn, Coins, Sparkles } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 export function Features() {
   const { t } = useTranslation()
   const features = [
     {
-      title: t('Switch models through one API'),
+      title: t('Affordable model access'),
       description: t(
-        'Use the same API endpoint for supported models from different providers.'
+        'Compare model prices and choose a rate that fits your budget.'
       ),
-      icon: Network,
+      icon: Coins,
       tone: 'bg-primary/10 text-primary',
     },
     {
-      title: t('See what each request costs'),
+      title: t('High-quality models'),
       description: t(
-        'Check token usage and charges for each call in your usage logs.'
+        'Choose capable models for coding, reasoning, and long documents.'
       ),
-      icon: Coins,
+      icon: Sparkles,
       tone: 'bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300',
     },
     {
-      title: t('Give each project its own key'),
-      description: t(
-        'Choose which models each key can use and set its quota and expiry.'
-      ),
-      icon: KeyRound,
+      title: t('Usage-based pricing'),
+      description: t('Pay for what you use and track spending as you go.'),
+      icon: ChartNoAxesColumn,
       tone: 'bg-sky-100 text-sky-800 dark:bg-sky-900/30 dark:text-sky-300',
     },
   ]
